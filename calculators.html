@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>BirgeFinance Calculators</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f4f6f9;
+margin:40px;
+}
+
+h1{
+text-align:center;
+}
+
+.calculator{
+background:white;
+padding:20px;
+margin:20px auto;
+width:400px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+input{
+width:100%;
+padding:8px;
+margin:5px 0;
+}
+
+button{
+background:#4CAF50;
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+width:100%;
+}
+
+.result{
+margin-top:10px;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>BirgeFinance Calculators</h1>
+
+<!-- SAVINGS CALCULATOR -->
+
+<div class="calculator">
+
+<h2>Накопления (Compound Interest)</h2>
+
+<input id="savingsP" placeholder="Начальная сумма">
+<input id="savingsR" placeholder="Годовая ставка %">
+<input id="savingsT" placeholder="Срок (лет)">
+
+<button onclick="calculateSavings()">Рассчитать</button>
+
+<div class="result" id="savingsResult"></div>
+
+</div>
+
+
+<!-- LOAN CALCULATOR -->
+
+<div class="calculator">
+
+<h2>Кредит (Annuity Payment)</h2>
+
+<input id="loanP" placeholder="Сумма кредита">
+<input id="loanR" placeholder="Годовая ставка %">
+<input id="loanN" placeholder="Срок (месяцы)">
+
+<button onclick="calculateLoan()">Рассчитать</button>
+
+<div class="result" id="loanResult"></div>
+
+</div>
+
+
+<!-- INVESTMENT CALCULATOR -->
+
+<div class="calculator">
+
+<h2>Инвестиции</h2>
+
+<input id="investP" placeholder="Начальный капитал">
+<input id="investR" placeholder="Годовая доходность %">
+<input id="investT" placeholder="Срок (лет)">
+
+<button onclick="calculateInvestment()">Рассчитать</button>
+
+<div class="result" id="investResult"></div>
+
+</div>
+
+
+<script src="calculators.js"></script>
+
+</body>
+</html>
